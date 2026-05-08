@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bhavishya Real Estates - Find premium apartments, villas, and plots in top locations." />
+  <title>Bhavishya Real Estates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-top">
+      <div class="brand-block">
+        <div class="brand-logo">BR</div>
+        <div>
+          <h1>Bhavishya Real Estates</h1>
+          <p>Trusted Builder Since 2008</p>
+        </div>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+      <nav id="mainNav" class="main-nav">
+        <a href="#projects">Projects</a>
+        <a href="#listings">Properties</a>
+        <a href="#locations">Localities</a>
+        <a href="#tools">Tools</a>
+        <a href="#contact" class="cta-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="hero-kicker">Buy | Sell | Rent</p>
+        <h2>Find Your Future Home in New Delhi</h2>
+        <p class="hero-subtext">Search verified properties from Bhavishya Real Estates with best-in-class pricing and fast site visits.</p>
+
+        <div class="search-card" id="listings">
+          <div class="search-tabs">
+            <button class="tab-btn active" data-tab="buy">Buy</button>
+            <button class="tab-btn" data-tab="rent">Rent</button>
+            <button class="tab-btn" data-tab="commercial">Commercial</button>
+          </div>
+
+          <form id="searchForm" class="search-form">
+            <label>
+              Location
+              <select id="locationSelect">
+                <option value="all">All Locations</option>
+                <option value="dwarka">Dwarka</option>
+                <option value="rohini">Rohini</option>
+                <option value="gurgaon">Gurgaon Border</option>
+                <option value="noida">Noida Extension</option>
+              </select>
+            </label>
+
+            <label>
+              Property Type
+              <select id="typeSelect">
+                <option value="all">All Types</option>
+                <option value="apartment">Apartment</option>
+                <option value="villa">Villa</option>
+                <option value="plot">Plot</option>
+                <option value="office">Office Space</option>
+              </select>
+            </label>
+
+            <label>
+              Budget
+              <select id="budgetSelect">
+                <option value="all">Any Budget</option>
+                <option value="50">Up to 50 Lakh</option>
+                <option value="100">Up to 1 Crore</option>
+                <option value="200">Up to 2 Crore</option>
+                <option value="999">2 Crore+</option>
+              </select>
+            </label>
+
+            <button type="submit" class="primary-btn">Search Properties</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <article>
+          <h3>1,250+</h3>
+          <p>Properties Listed</p>
+        </article>
+        <article>
+          <h3>420+</h3>
+          <p>Happy Families</p>
+        </article>
+        <article>
+          <h3>22</h3>
+          <p>Years in Market</p>
+        </article>
+        <article>
+          <h3>4.8/5</h3>
+          <p>Customer Rating</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Projects</h2>
+          <p>Curated residential projects built with modern amenities and strong resale value.</p>
+        </div>
+
+        <div class="cards-grid" id="propertyGrid"></div>
+      </div>
+    </section>
+
+    <section class="section alt" id="locations">
+      <div class="container">
+        <div class="section-head">
+          <h2>Popular Localities</h2>
+          <p>Choose from high-demand zones with excellent connectivity and social infrastructure.</p>
+        </div>
+
+        <div class="locality-grid">
+          <article>
+            <h3>Dwarka Sector 21</h3>
+            <p>Metro connectivity, schools, and premium gated societies.</p>
+          </article>
+          <article>
+            <h3>Rohini Sector 13</h3>
+            <p>Family-friendly neighborhood with malls and hospitals nearby.</p>
+          </article>
+          <article>
+            <h3>Noida Extension</h3>
+            <p>Affordable high-rise options with fast-growing infrastructure.</p>
+          </article>
+          <article>
+            <h3>Gurgaon Border</h3>
+            <p>Corporate belt with top-grade commercial and luxury housing demand.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tools">
+      <div class="container">
+        <div class="section-head">
+          <h2>Tools & Advice</h2>
+          <p>Make informed decisions with essential home-buying tools.</p>
+        </div>
+
+        <div class="tools-grid">
+          <article>
+            <h3>EMI Calculator</h3>
+            <p>Estimate monthly loan repayments in seconds.</p>
+          </article>
+          <article>
+            <h3>Price Trends</h3>
+            <p>Track locality-level trends before purchasing.</p>
+          </article>
+          <article>
+            <h3>Legal Assistance</h3>
+            <p>Get documentation and registration support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Bhavishya Real Estates</h3>
+        <p>Office 112, Skyline Plaza, New Delhi</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>+91 98765 43210</p>
+        <p>hello@bhavishyarealestates.in</p>
+      </div>
+      <div>
+        <h4>Working Hours</h4>
+        <p>Mon-Sat: 9:30 AM - 7:00 PM</p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Bhavishya Real Estates. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
